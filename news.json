@@ -1,5 +1,77 @@
 [
   {
+    "title": "Royal Navy signs Talon deal for carrier drone trial",
+    "url": "https://ukdefencejournal.org.uk/royal-navy-signs-talon-deal-for-carrier-drone-trial/",
+    "source": "UK Defence Journal",
+    "snippet": "The Royal Navy and Northrop Grumman have signed a statement of intent to fly the Talon jet drone from a Queen Elizabeth-class carrier deck in UK waters in late 2027.\nThe post Royal Navy signs Talon de",
+    "date": "2026-12-07",
+    "tag": "UK"
+  },
+  {
+    "title": "Major defence investment summit brings total investment into UK defence this year to £16 billion",
+    "url": "https://www.gov.uk/government/news/major-defence-investment-summit-brings-total-private-investment-into-uk-defence-this-year-to-16-billion",
+    "source": "Ministry of Defence - Activity on GOV.UK",
+    "snippet": "More cutting-edge military technology will be available to UK Armed Forces personnel, following the most significant collaboration between UK defence and private finance since the Second World War.",
+    "date": "2026-12-07",
+    "tag": "UK"
+  },
+  {
+    "title": "Thales UK contract secures RAF's High-G training centrifuge",
+    "url": "https://www.gov.uk/government/news/thales-uk-contract-secures-rafs-high-g-training-centrifuge",
+    "source": "Ministry of Defence - Activity on GOV.UK",
+    "snippet": "National Armaments has awarded a £31.7 million contract to Thales UK to continue to operate the High-G Testing and Training Facility at RAF Cranwell.",
+    "date": "2026-12-07",
+    "tag": "UK"
+  },
+  {
+    "title": "Uplift360 flies a drone component built from fully sovereign, supply-chain-secure advanced materials",
+    "url": "https://euro-sd.com/2026/12/news/exclusive-news/54950/uplift360/",
+    "source": "European Security & Defence",
+    "snippet": "Uplift360 has broken new ground by achieving the flight of a drone component made from advanced material that is secure … mehr... \nThe post Uplift360 flies a drone component built from fully sovereign",
+    "date": "2026-12-07",
+    "tag": "EU"
+  },
+  {
+    "title": "Lithuanian startup develops satellite-guided strike drones",
+    "url": "https://defence-blog.com/lithuanian-startup-develops-satellite-guided-strike-drones/",
+    "source": "The Defence Blog – Military and Defense News",
+    "snippet": "A Lithuanian startup founded just two years ago says its newest long-range strike drone, the satellite-guided AMIWINGS W-1E, flew 170 km (106 miles) carrying an extra 10 kg (22 pounds) of payload in a",
+    "date": "2026-12-07",
+    "tag": "EU"
+  },
+  {
+    "title": "US Army officials want unique ‘data backbone’ to power NATO eastern defense",
+    "url": "https://www.defensenews.com/global/europe/2026/12/07/us-army-officials-want-unique-data-backbone-to-power-nato-eastern-defense/",
+    "source": "Defense News",
+    "snippet": "With NATO’s Eastern Flank Deterrence Initiative targeting an initial counter-drone operational capability in 2027, U.S. Army commanders say its data backbone could allow allies to freely share data wh",
+    "date": "2026-12-07",
+    "tag": "World"
+  },
+  {
+    "title": "The Promise and Peril of Underwater Autonomy",
+    "url": "https://warontherocks.com/cogs-of-war/the-promise-and-peril-of-underwater-autonomy/",
+    "source": "War on the Rocks",
+    "snippet": "As the Navy rethinks the balance between crewed and unmanned platforms, a new crop of startups is building vehicles that must operate in the ocean’s depths with no GPS and minimal communications. Rep.",
+    "date": "2026-12-07",
+    "tag": "World"
+  },
+  {
+    "title": "U.S. Air Force taps 7 firms to design Reaper successor drone",
+    "url": "https://defence-blog.com/u-s-air-force-taps-7-firms-to-design-reaper-successor-drone/",
+    "source": "The Defence Blog – Military and Defense News",
+    "snippet": "The U.S. Air Force has selected seven companies, most of them startups and nontraditional defense firms, to develop a low-cost, mass-producible drone designed to carry a 2,800-pound (1,270 kg) payload",
+    "date": "2026-12-07",
+    "tag": "World"
+  },
+  {
+    "title": "China’s Mysterious Trimaran Is An Ultra-Modular Uncrewed Arsenal Ship (Updated)",
+    "url": "https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons",
+    "source": "TWZ",
+    "snippet": "The bizarre naval vessel that was spotted in a shipyard in Shanghai is all about stuffing as many containerized weapons and sensors onboard as possible. \nThe post China’s Mysterious Trimaran Is An Ult",
+    "date": "2026-12-06",
+    "tag": "World"
+  },
+  {
     "title": "MI6 chief warns of ‘catastrophic risk’ of AI speeding up development of chemical weapons",
     "url": "https://www.independent.co.uk/news/world/europe/mi6-ai-warning-russia-cyber-attacks-b3097272.html",
     "source": "The Independent World",
@@ -102,37 +174,5 @@
     "snippet": "South Korea’s LIG D&A has named its land-based close-in weapon system L-CIWS, a 30mm Gatling gun that fires more than 4,200 rounds a minute and uses artificial intelligence to pick targets and correct",
     "date": "2026-12-04",
     "tag": "Korea"
-  },
-  {
-    "title": "Naval Group and ASMAR sign MoU",
-    "url": "https://euro-sd.com/2026/12/news/sea/54932/naval-group-asmar/",
-    "source": "European Security & Defence",
-    "snippet": "Naval Group and ASMAR signed an Memorandum of Understanding (MoU) to extend their collaboration into the field of naval autonomous … mehr... \nThe post Naval Group and ASMAR sign MoU appeared first on ",
-    "date": "2026-12-03",
-    "tag": "EU"
-  },
-  {
-    "title": "Army CTO urges industry teamwork to increase interoperability for modeling and simulation products",
-    "url": "https://breakingdefense.com/2026/12/army-cto-urges-industry-teamwork-to-increase-interoperability-for-modeling-and-simulation-products/",
-    "source": "Breaking Defense",
-    "snippet": "“Industry, my ask to you, is team with each other, come up with the collaborative solutions so that we can actually design, build, operate together and deploy it as fast as humanly possible to make su",
-    "date": "2026-12-03",
-    "tag": "World"
-  },
-  {
-    "title": "Army’s Permissive Test Range Initiative off to ‘terrific start’ as service evaluates demand for  more ranges",
-    "url": "https://breakingdefense.com/2026/12/armys-permissive-test-range-initiative-off-to-terrific-start-as-service-evaluates-demand-for-more-ranges/",
-    "source": "Breaking Defense",
-    "snippet": "An official from ATEC said 150 companies have indicated they’d like to participate in the program, and thus far, the Army has completed around two dozen test actions and is gearing up to hold 93 more.",
-    "date": "2026-12-03",
-    "tag": "World"
-  },
-  {
-    "title": "Could Congress derail Trump’s plans for steam-powered catapults?",
-    "url": "https://breakingdefense.com/2026/12/could-congress-derail-trumps-plans-for-steam-powered-catapults/",
-    "source": "Breaking Defense",
-    "snippet": "Two key senators are pushing back on plans to abandon electromagnetic aircraft launch systems.",
-    "date": "2026-12-03",
-    "tag": "World"
   }
 ]
