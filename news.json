@@ -1,5 +1,85 @@
 [
   {
+    "title": "UK to test Talon drone wingman for its F-35 fighter jets",
+    "url": "https://defence-blog.com/uk-to-test-talon-drone-wingman-for-its-f-35-fighter-jets/",
+    "source": "The Defence Blog – Military and Defense News",
+    "snippet": "The Royal Navy plans to launch Northrop Grumman’s jet-powered Talon drone from one of its aircraft carriers in late 2027, the first step toward flying uncrewed combat aircraft alongside its F-35B figh",
+    "date": "2026-12-08",
+    "tag": "UK"
+  },
+  {
+    "title": "UK holds industry day on drone wingman programme",
+    "url": "https://ukdefencejournal.org.uk/uk-holds-industry-day-on-drone-wingman-programme/",
+    "source": "UK Defence Journal",
+    "snippet": "The MoD says it is engaging proactively with industry on Collaborative Combat Aircraft.\nThe post UK holds industry day on drone wingman programme first appeared on UK Defence Journal.",
+    "date": "2026-12-08",
+    "tag": "UK"
+  },
+  {
+    "title": "British Typhoons get APKWS rockets to shoot down drones",
+    "url": "https://defence-blog.com/british-typhoons-get-apkws-rockets-to-shoot-down-drones/",
+    "source": "The Defence Blog – Military and Defense News",
+    "snippet": "Royal Air Force Typhoon fighters flying over the Middle East are now carrying laser-guided rockets built to shoot down attack drones, after the weapon went from testing to front-line use in less than ",
+    "date": "2026-12-08",
+    "tag": "UK"
+  },
+  {
+    "title": "MoD major projects review board has been disbanded",
+    "url": "https://ukdefencejournal.org.uk/mod-major-projects-review-board-has-been-disbanded/",
+    "source": "UK Defence Journal",
+    "snippet": "The MoD's Major Projects Review Board, set up in 2011, has been disbanded, with independent assurance now carried out by the National Infrastructure and Service Transformation Authority.\nThe post MoD ",
+    "date": "2026-12-08",
+    "tag": "UK"
+  },
+  {
+    "title": "British Navy to launch Northrop’s ‘Talon’ combat drone from aircraft carrier",
+    "url": "https://www.defensenews.com/global/europe/2026/12/07/british-navy-to-launch-northrops-talon-combat-drone-from-aircraft-carrier/",
+    "source": "Defense News",
+    "snippet": "The British Royal Navy is to fly a Northrop Grumman Collaborative Combat Aircraft (CCA) from the deck of an aircraft carrier next year as it seeks jet-powered drones to fly alongside its F-35B fleet.",
+    "date": "2026-12-07",
+    "tag": "UK"
+  },
+  {
+    "title": "Uplift360 flies a drone component built from fully sovereign, supply-chain-secure advanced materials",
+    "url": "https://euro-sd.com/2026/12/news/exclusive-news/54950/uplift360/",
+    "source": "European Security & Defence",
+    "snippet": "Uplift360 has broken new ground by achieving the flight of a drone component made from advanced material that is secure … mehr... \nThe post Uplift360 flies a drone component built from fully sovereign",
+    "date": "2026-12-07",
+    "tag": "EU"
+  },
+  {
+    "title": "As the space arms race speeds up, UN talks on preventing war in the heavens stall",
+    "url": "https://breakingdefense.com/2026/12/as-the-space-arms-race-speeds-up-un-talks-on-preventing-war-in-the-heavens-stall/",
+    "source": "Breaking Defense",
+    "snippet": "Jessica West, senior researcher at Canada’s Project Ploughshares, said the current geopolitical divisions are so great that it seems like the antagonists are living in two different worlds.",
+    "date": "2026-12-07",
+    "tag": "World"
+  },
+  {
+    "title": "Beyond humanoids: China’s military robotics ambitions",
+    "url": "https://breakingdefense.com/2026/12/beyond-humanoids-chinas-military-robotics-ambitions/",
+    "source": "Breaking Defense",
+    "snippet": "A review of Chinese military procurement requests reveals where Beijing is placing its robotics bets, and where the Pentagon should take notice.",
+    "date": "2026-12-07",
+    "tag": "World"
+  },
+  {
+    "title": "X-BAT VTOL “Fighter” Drone Nears First Flight",
+    "url": "https://www.twz.com/air/x-bat-vtol-fighter-drone-nears-first-flight",
+    "source": "TWZ",
+    "snippet": "Shield AI is counting down to begin tethered flight testing of its autonomous VTOL combat jet in Kansas.\nThe post X-BAT VTOL “Fighter” Drone Nears First Flight appeared first on TWZ.",
+    "date": "2026-12-07",
+    "tag": "World"
+  },
+  {
+    "title": "China’s Surging AI-Fueled ‘Kill Web’ Battle Networks Risk Eroding Key U.S. Military Advantage",
+    "url": "https://www.twz.com/news-features/chinas-surging-ai-fueled-kill-web-battle-networks-risk-eroding-key-u-s-military-advantage",
+    "source": "TWZ",
+    "snippet": "Ominous messages are coming from top U.S. officials over the Chinese military's rapid advances in networking that put targets at risk globally.\nThe post China’s Surging AI-Fueled ‘Kill Web’ Battle Net",
+    "date": "2026-12-07",
+    "tag": "World"
+  },
+  {
     "title": "Royal Navy signs Talon deal for carrier drone trial",
     "url": "https://ukdefencejournal.org.uk/royal-navy-signs-talon-deal-for-carrier-drone-trial/",
     "source": "UK Defence Journal",
@@ -22,14 +102,6 @@
     "snippet": "National Armaments has awarded a £31.7 million contract to Thales UK to continue to operate the High-G Testing and Training Facility at RAF Cranwell.",
     "date": "2026-12-07",
     "tag": "UK"
-  },
-  {
-    "title": "Uplift360 flies a drone component built from fully sovereign, supply-chain-secure advanced materials",
-    "url": "https://euro-sd.com/2026/12/news/exclusive-news/54950/uplift360/",
-    "source": "European Security & Defence",
-    "snippet": "Uplift360 has broken new ground by achieving the flight of a drone component made from advanced material that is secure … mehr... \nThe post Uplift360 flies a drone component built from fully sovereign",
-    "date": "2026-12-07",
-    "tag": "EU"
   },
   {
     "title": "Lithuanian startup develops satellite-guided strike drones",
@@ -94,85 +166,5 @@
     "snippet": "X-Bow Systems’ Buckler, a drone interceptor the company says costs less than $100,000, has flown three more successful test flights, the company said this week. The flights wrapped up what X-Bow calle",
     "date": "2026-12-05",
     "tag": "World"
-  },
-  {
-    "title": "Britain developing orbital and anti-satellite defences",
-    "url": "https://ukdefencejournal.org.uk/britain-developing-orbital-and-anti-satellite-defences/",
-    "source": "UK Defence Journal",
-    "snippet": "The MoD is developing Space Control capabilities across orbital warfare, electronic warfare and countering direct ascent anti-satellite weapons, the Armed Forces Minister said.\nThe post Britain develo",
-    "date": "2026-12-04",
-    "tag": "UK"
-  },
-  {
-    "title": "China tested a space-based interceptor: Report",
-    "url": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
-    "source": "Breaking Defense",
-    "snippet": "A Pentagon spokesperson confirmed the DoD is “aware” of a space weapons test by China, but would provide no other details.",
-    "date": "2026-12-04",
-    "tag": "World"
-  },
-  {
-    "title": "This Chinese Satellite Just Fired A Space-Based Anti-Missile Interceptor: Report",
-    "url": "https://www.twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report",
-    "source": "TWZ",
-    "snippet": "A Chinese test of a satellite-launched interceptor, even if it was unsuccessful, has broad implications as the weaponization of space accelerates.\nThe post This Chinese Satellite Just Fired A Space-Ba",
-    "date": "2026-12-04",
-    "tag": "World"
-  },
-  {
-    "title": "Machina plans new AI-powered robotics factory in Huntsville, with two more to follow",
-    "url": "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow/",
-    "source": "Breaking Defense",
-    "snippet": "CEO Ed Mehr told Breaking Defense that the forthcoming Alabama facility will initially focus on producing components for the JASSM cruise missile, and that other defense platforms could follow.",
-    "date": "2026-12-04",
-    "tag": "World"
-  },
-  {
-    "title": "US Army to prioritize plug-and-play features in spending on new weapons",
-    "url": "https://www.defensenews.com/land/2026/12/04/us-army-to-prioritize-plug-and-play-features-in-spending-on-new-weapons/",
-    "source": "Defense News",
-    "snippet": "The U.S. Army acquisition trend follows lessons from the war in Ukraine, where sensors, electronic warfare, precision fires and low-cost drones are putting all forces at risk all the time.",
-    "date": "2026-12-04",
-    "tag": "World"
-  },
-  {
-    "title": "NATO to launch counter-drone eastern flank deterrence initiative next year",
-    "url": "https://www.defensenews.com/global/europe/2026/12/04/nato-to-launch-counter-drone-eastern-flank-deterrence-initiative-next-year/",
-    "source": "Defense News",
-    "snippet": "The alliance’s Eastern Flank Deterrence Initiative is moving toward an initial operational capability for counter-drone operations in 2027.",
-    "date": "2026-12-04",
-    "tag": "EU"
-  },
-  {
-    "title": "No transparency notice for Ajax deal under warlike rule",
-    "url": "https://ukdefencejournal.org.uk/no-transparency-notice-for-ajax-deal-under-warlike-rule/",
-    "source": "UK Defence Journal",
-    "snippet": "No transparency notice was published for the £2.2bn Ajax support package because the 2010 contract was awarded under a warlike stores exemption.\nThe post No transparency notice for Ajax deal under war",
-    "date": "2026-12-04",
-    "tag": "UK"
-  },
-  {
-    "title": "Defence cannot say how many innovations reached service",
-    "url": "https://ukdefencejournal.org.uk/defence-cannot-say-how-many-innovations-reached-service/",
-    "source": "UK Defence Journal",
-    "snippet": "The MoD does not hold a central figure for innovation projects that moved into service in the last two years, Luke Pollard said, as UK Defence Innovation's tracking matures.\nThe post Defence cannot sa",
-    "date": "2026-12-04",
-    "tag": "UK"
-  },
-  {
-    "title": "MoD withholds share of munitions parts sourced overseas",
-    "url": "https://ukdefencejournal.org.uk/mod-withholds-share-of-munitions-parts-sourced-overseas/",
-    "source": "UK Defence Journal",
-    "snippet": "The MoD has refused on national security grounds to say how much of the propellant, explosives and components in UK munitions comes from overseas suppliers.\nThe post MoD withholds share of munitions p",
-    "date": "2026-12-04",
-    "tag": "UK"
-  },
-  {
-    "title": "South Korea develops Gatling gun to stop drones and rockets",
-    "url": "https://defence-blog.com/south-korea-develops-gatling-gun-to-stop-drones-and-rockets/",
-    "source": "The Defence Blog – Military and Defense News",
-    "snippet": "South Korea’s LIG D&A has named its land-based close-in weapon system L-CIWS, a 30mm Gatling gun that fires more than 4,200 rounds a minute and uses artificial intelligence to pick targets and correct",
-    "date": "2026-12-04",
-    "tag": "Korea"
   }
 ]
