@@ -1,5 +1,45 @@
 [
   {
+    "title": "Denmark adjusts defense investments: Fewer tanks, more drones for army and hybrid naval fleet",
+    "url": "https://breakingdefense.com/2026/12/denmark-adjusts-defense-investments-fewer-tanks-more-drones-for-army-and-hybrid-naval-fleet/",
+    "source": "Breaking Defense",
+    "snippet": "“Experiences from the war in Ukraine show how technology is being used in new ways. I saw this myself when I was in Ukraine last week – and to an extent we have not seen before,” the Danish defense mi",
+    "date": "2026-12-09",
+    "tag": "EU"
+  },
+  {
+    "title": "Romania joins Germany in buying air-defense tech for Black Sea operations",
+    "url": "https://www.defensenews.com/global/europe/2026/12/09/romania-joins-germany-in-buying-air-defense-tech-for-black-sea-operations/",
+    "source": "Defense News",
+    "snippet": "The Romanian Ministry of National Defence plans to buy two Surface-to-Air Missile Operations Center (SAMOC) systems from Airbus Defence and Space, setting up a joint procurement with Germany.",
+    "date": "2026-12-09",
+    "tag": "EU"
+  },
+  {
+    "title": "MOD works with industry to ensure supply chain is cyber secure",
+    "url": "https://www.gov.uk/government/news/mod-works-with-industry-to-ensure-supply-chain-is-cyber-secure",
+    "source": "Ministry of Defence - Activity on GOV.UK",
+    "snippet": "Experts are encouraging more suppliers to engage with the Defence Cyber Certification (DCC) scheme.",
+    "date": "2026-12-09",
+    "tag": "UK"
+  },
+  {
+    "title": "‘Highly likely’ Iran was behind cyber-attack on UK firm, says security minister",
+    "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
+    "source": "Technology | The Guardian",
+    "snippet": "Dan Jarvis says state actors probably carried out global campaign in July that reportedly hit British power plantUK politics live – latest updatesIran was probably behind a cyber-attack that hit a UK ",
+    "date": "2026-12-09",
+    "tag": "UK"
+  },
+  {
+    "title": "EU unveils plan to curb ‘deadly’ Chinese dependencies",
+    "url": "https://www.rapporteur.com/news/eu-unveils-plan-to-curb-deadly-chinese-dependencies/",
+    "source": "Rapporteur - Feeds",
+    "snippet": "Brussels tools up to defend against competitors that ‘weaponise dependencies against us,’ says Šefčovič",
+    "date": "2026-12-09",
+    "tag": "EU"
+  },
+  {
     "title": "UK to test Talon drone wingman for its F-35 fighter jets",
     "url": "https://defence-blog.com/uk-to-test-talon-drone-wingman-for-its-f-35-fighter-jets/",
     "source": "The Defence Blog – Military and Defense News",
@@ -141,30 +181,6 @@
     "source": "TWZ",
     "snippet": "The bizarre naval vessel that was spotted in a shipyard in Shanghai is all about stuffing as many containerized weapons and sensors onboard as possible. \nThe post China’s Mysterious Trimaran Is An Ult",
     "date": "2026-12-06",
-    "tag": "World"
-  },
-  {
-    "title": "MI6 chief warns of ‘catastrophic risk’ of AI speeding up development of chemical weapons",
-    "url": "https://www.independent.co.uk/news/world/europe/mi6-ai-warning-russia-cyber-attacks-b3097272.html",
-    "source": "The Independent World",
-    "snippet": "‘The peril is real’, Britain’s spy chief has warned of the rapidly accelerating technology",
-    "date": "2026-12-05",
-    "tag": "UK"
-  },
-  {
-    "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
-    "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
-    "source": "Technology | The Guardian",
-    "snippet": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agencyWhy has MI6 chief issued warnings about Russian AI cyber-attacks?T",
-    "date": "2026-12-05",
-    "tag": "UK"
-  },
-  {
-    "title": "X-Bow’s sub-$100K Buckler drone killer passes three test flights",
-    "url": "https://defence-blog.com/x-bows-sub-100k-buckler-drone-killer-passes-three-test-flights/",
-    "source": "The Defence Blog – Military and Defense News",
-    "snippet": "X-Bow Systems’ Buckler, a drone interceptor the company says costs less than $100,000, has flown three more successful test flights, the company said this week. The flights wrapped up what X-Bow calle",
-    "date": "2026-12-05",
     "tag": "World"
   }
 ]
